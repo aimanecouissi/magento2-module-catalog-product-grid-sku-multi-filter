@@ -1,0 +1,40 @@
+{
+    "name": "aimanecouissi/module-catalog-product-grid-sku-multi-filter",
+    "version": "1.0.0",
+    "description": "Filter the Admin product grid by multiple SKUs",
+    "type": "magento2-module",
+    "keywords": [
+        "magento2",
+        "magento",
+        "adobe-commerce",
+        "catalog",
+        "product-grid",
+        "sku-filter"
+    ],
+    "homepage": "https://github.com/aimanecouissi/magento2-module-catalog-product-grid-sku-multi-filter",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Aimane Couissi",
+            "email": "contact@aimanecouissi.com",
+            "homepage": "https://www.aimanecouissi.com/",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "magento/framework": "103.0.*"
+    },
+    "support": {
+        "issues": "https://github.com/aimanecouissi/magento2-module-catalog-product-grid-sku-multi-filter/issues",
+        "source": "https://github.com/aimanecouissi/magento2-module-catalog-product-grid-sku-multi-filter"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "AimaneCouissi\\CatalogProductGridSkuMultiFilter\\": ""
+        }
+    }
+}
